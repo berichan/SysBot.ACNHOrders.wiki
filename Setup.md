@@ -32,9 +32,11 @@ Run the SysBot.ACNHOrders.exe file in the SysBot-ACNH-Orders folder
 ![](https://i.imgur.com/f66QnN7.png)
 
 This will create an empty config.json which you will need to fill out. Most of the fields are self-explanatory, and are explained in the SysBot.AnimalCrossing repo at the top of this page. I'll summarize the few you need to change here:
+
 Main:
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
   * Do not share this token with other people, as it will allow them to run their own code on your bot account.
+
 OrderConfig:
 * **MaxQueueCount**: The maximum number of people the bot will queue before it stops accepting new users.
   * This is a slow bot, 99 people in the queue would take ~8 hours to run down, so this is the internal hard limit.
@@ -48,6 +50,7 @@ OrderConfig:
   * Or do be mean, I'm a wiki, not a cop.
 * **RetryFetchDodoOnFail**: Whether or not to retry fetching the dodo code if the first try fails.
   * Set this to true if your connection isn't perfect.
+
 The WrapAllItems and WrappingPaper values will be ignored in the OrderConfig part of the config, leave them as-is.
 
 
