@@ -22,12 +22,11 @@ Configure the bot's settings on your server. If you only want it in a few specif
 
 **NOTE:** You will need to restart the `.exe` for changes to take affect, after restarting you will also need to set the dodo code again.
 
-## Switch & Game Setup ##
+## Configuration Setup ##
 Install either my [sys-botbase](https://github.com/berichan/sys-botbase/releases) or the original [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and [ldn-mitm](https://github.com/spacemeowx2/ldn_mitm/releases) to your switch running atmosphere if you haven't done already. Both of these are required to run this program.
 
 Download and unzip [ACNH.SysBotOrders](https://berichan.github.io/GetNHSE/?SysBotOrders) to your computer.
 
-1)
 Run the SysBot.ACNHOrders.exe file in the SysBot-ACNH-Orders folder
 ![](https://i.imgur.com/f66QnN7.png)
 
@@ -58,5 +57,28 @@ Main (again):
 * **MapPlaceX/Y** This is where your items will be injected for the order, try to make them as close to the airport as possible.
   * Use either ACNHMobileSpawner or NHSE to find good co-ordinates. Here's an example co-ordinate using the map editor in ACNHMobileSpawner: 
 ![](https://i.imgur.com/N2oJxj5.png)
+* **MapPullChunkSize* How much of the map to pull over the network at a time. Set this to a lower amount if you are experiencing atmosphere crashes
+  * The maximum value for this is 8192, which will give you the fastest map injection functionality.
+* **IP**: The IP that should be connected to.
+  * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
+* **Port**: Port the bot will try to connect to, do not change this.  
 
+## Game Setup
+Turn on your console, open up animal crossing to the point where you've just exited your house (don't move at all!) then run the SysBot.ACNHOrders.exe again.
 
+These next few steps will create "anchors" which are places your player will teleport to for the bot functionality to work. 
+There are 5 of these anchors you need to set and it should take about 5 minutes if you get them right the first time:
+
+To set an anchor, a sudo user on discord (or the bot owner) will need to do use following commands:
+
+* **$setAnchor**: To set that as the anchor for that position.
+* **$loadAnchor**: To load that anchor (should only be used for debugging to see if you've set the anchor correctly.
+
+0: HouseEntryAnchor
+Set this anchor immediately when your player exits the house on start up. The command is `$setanchor 0` and test with `$loadanchor 0`
+![](https://i.imgur.com/V9eGx1x.png)
+
+1: DropPositionAnchor
+2: AirportEntryAnchor
+3: OrvilleTalkAnchor
+4: AirportExitAnchor
