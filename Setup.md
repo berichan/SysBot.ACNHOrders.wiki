@@ -1,5 +1,12 @@
 Please note that the setup to this bot is much different to other sysbots, and migrating will require you to move both the config.json and anchors.bin file.
 
+To use this bot, you must be using a save that:
+1) Has no "best friends"
+2) Does not have a nook miles ticket in the inventory
+3) Has used up the nook miles ticket you get for free from Tom Nook
+4) Has already gone through the "legal eagles" talk with Orville for online play, and
+5) Has the airport, house, and the map spawn location as close to each-other as possible.
+
 Parts of this guide are liberally adapted from [SysBot.AnimalCrossing](https://github.com/kwsch/SysBot.AnimalCrossing) by [kwsch](https://github.com/sponsors/kwsch).
 
 I would also like to credit to [Glaze](https://github.com/Glazelf) for the amazing documentation upkeep he does.
@@ -75,10 +82,34 @@ To set an anchor, a sudo user on discord (or the bot owner) will need to do use 
 * **$loadAnchor**: To load that anchor (should only be used for debugging to see if you've set the anchor correctly.
 
 0: HouseEntryAnchor
-Set this anchor immediately when your player exits the house on start up. The command is `$setanchor 0` and test with `$loadanchor 0`
-![](https://i.imgur.com/V9eGx1x.png)
+
+Set this anchor immediately when your player exits the house on start up. The command to set the anchor is `$setanchor 0` and test with `$loadanchor 0`
+![Example](https://i.imgur.com/V9eGx1x.png)
 
 1: DropPositionAnchor
+
+Set this anchor somewhere close to the airport, this is where your player will wait for the duration of the other player's pickup. The other user may use SysBot.AnimalCrossing-style drop commands or drop commands created with ACNHMobileSpawner just incase they've forgotten anything here, so ensure there is space for the drop. The command to set the anchor is `$setanchor 1` and test with `$loadanchor 1`
+![Example](https://i.imgur.com/nbjXew0.png)
+
 2: AirportEntryAnchor
+
+Set this anchor diagonally facing the airport entry door. The command to set the anchor is `$setanchor 2` and test with `$loadanchor 2`
+![Example](https://i.imgur.com/YnOI5OO.png)
+
 3: OrvilleTalkAnchor
+
+Set this anchor in front of Orville, the dodo, at the airport. The command to set the anchor is `$setanchor 3` and test with `$loadanchor 3`
+![Example](https://i.imgur.com/4Q66wqW.png)
+
 4: AirportExitAnchor
+
+Set this anchor at the airport facing the exit door. The command to set the anchor is `$setanchor 4` and test with `$loadanchor 4`
+![Example](https://i.imgur.com/4Q66wqW.png)
+
+## Testing
+
+You can order an item using $order <item name> or using the catalogue functionality of ACNHMobileSpawner.
+
+There are two types of order loops:
+1) The "long" loop. This one restarts the game before starting the order functions. The first order will require this as well as orders after a fault/no-arrival. 
+2) The "shorter" loop. After a successfull order, the bot will wait at Orville, then begin the order functions.
