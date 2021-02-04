@@ -31,4 +31,24 @@ Download and unzip [ACNH.SysBotOrders](https://berichan.github.io/GetNHSE/?SysBo
 Run the SysBot.ACNHOrders.exe file in the SysBot-ACNH-Orders folder
 ![](https://i.imgur.com/f66QnN7.png)
 
-This will create an empty config.json which you will need to fill out. In t
+This will create an empty config.json which you will need to fill out. Most of the fields are self-explanatory, and are explained in the SysBot.AnimalCrossing repo at the top of this page. I'll summarize the few you need to change here:
+Main:
+* **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
+  * Do not share this token with other people, as it will allow them to run their own code on your bot account.
+OrderConfig:
+* **MaxQueueCount**: The maximum number of people the bot will queue before it stops accepting new users.
+  * This is a slow bot, 99 people in the queue would take ~8 hours to run down, so this is the internal hard limit.
+* **UserTimeAllowed**: How long the player is allowed to stay on your island before they are booted.
+  * Somewhere between 150 - 200 seconds should be fine. If you want people to rush then you may set this as low as 120 seconds.
+* **WaitForArriverTime**: How long the bot will wait for the player to **start arriving** before their order is cancelled.
+  * Somewhere between 60 - 90 seconds is good. The bot will tell the player to clean their inventory and wait on the dodo code screen when starting.
+* **ArrivalTime**: The amount of time it takes for someone to arrive at your island. 
+  * This will depend on both your's and the other player's connection. Leave it at 60 seconds if you don't want to time it.
+* **CompleteOrderMessage**: What to send the player once they leave the island. Pick something cute, don't be mean.
+  * Or do be mean, I'm a wiki, not a cop.
+* **RetryFetchDodoOnFail**: Whether or not to retry fetching the dodo code if the first try fails.
+  * Set this to true if your connection isn't perfect.
+The WrapAllItems and WrappingPaper values will be ignored in the OrderConfig part of the config, leave them as-is.
+
+
+
