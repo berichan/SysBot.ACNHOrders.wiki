@@ -3,9 +3,10 @@ Please note that the setup to this bot is much different to other sysbots, and m
 To use this bot, you must be using a save that:
 1) Has no "best friends"
 2) Does not have a nook miles ticket in the inventory
-3) Has used up the nook miles ticket you get for free from Tom Nook
-4) Has already gone through the "legal eagles" talk with Orville for online play, and
-5) Has the airport, house, and the map spawn location as close to each-other as possible.
+3) Only has one player living on the island
+4) Has used up the nook miles ticket you get for free from Tom Nook
+5) Has already gone through the "legal eagles" talk with Orville for online play, and
+6) Has the airport, house, and the map spawn location as close to each-other as possible.
 
 Parts of this guide are liberally adapted from [SysBot.AnimalCrossing](https://github.com/kwsch/SysBot.AnimalCrossing) by [kwsch](https://github.com/sponsors/kwsch).
 
