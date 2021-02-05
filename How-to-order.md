@@ -1,0 +1,14 @@
+Ordering items is the same as [SysBot.AnimalCrossing](https://github.com/kwsch/SysBot.AnimalCrossing) but item orders behave slightly differently.
+
+## Order Commands
+
+All commands will stack all stackable items to the maximum value, this does not need to be manually set (but you can do if you want)
+
+`$order <item names>`: You will be queued for the items written in the command, all orders will automatically be spread over 40 slots. So if you order 4 different items then you will get 10 of each.
+`$order [nhi file]`: Simply attach an nhi (New Horizons Inventory) file created by either ACNHMobileSpawner or NHSE to your message with this command and you will be queued for these items. 
+
+## Support Discord
+
+I have 2 channels in my discord where you can copy/paste/adapt order instructions, as well as a channel for ordering using ACNHMobileSpawner. Feel free to use them as a template for your own channels.
+
+[<img src="https://canary.discordapp.com/api/guilds/771477382409879602/widget.png?style=banner2">](https://discord.gg/5bT8XK8dYe)
