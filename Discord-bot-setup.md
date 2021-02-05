@@ -1,10 +1,10 @@
 Please note that the setup to this bot is much different to other sysbots, and migrating will require you to move both the config.json and anchors.bin file.
 
-How this bot works:
+How this bot works per order:
 1) Restart the game if this is the first order or the last order faulted. This is the most reliable way to do this if running endlessly atm, and the bot is designed to work full automated without any input from the host.
 2) Wait for Isabelle's speech (if any), Notify player to be ready, teleport player into their airport then in front of orville (or start here if the last order was a success), open gate & inform dodo code.
 3) Notify player to come now, teleport outside into drop zone. Once the player arrives, wait for them to leave (or close and restart if they fail to show up in the allocated time)
-4) Once the timer runs out or the user leaves, close the gate and start over with next user.
+4) Once the timer runs out or the user leaves, close the gate and start over with next user in the queue.
 
 To use this bot, you must be using a save that:
 1) Has no "best friends"
