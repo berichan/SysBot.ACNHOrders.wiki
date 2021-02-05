@@ -12,4 +12,6 @@ All commands will stack all stackable items to the maximum value, this does not 
 
 I have 2 channels in my discord where you can copy/paste/adapt order instructions, as well as a channel for ordering using ACNHMobileSpawner. Feel free to use them as a template for your own channels.
 
+These channels are #how-to-order and #how-to-order-acnhms. If you need help please post in #acnhms-bot-help but please stay on topic, the channel is not for begging people to help you install custom firmware.
+
 [<img src="https://canary.discordapp.com/api/guilds/771477382409879602/widget.png?style=banner2">](https://discord.gg/5bT8XK8dYe)
