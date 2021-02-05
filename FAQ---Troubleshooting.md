@@ -1,0 +1,1 @@
+I could copy and paste the SysBot.AnimalCrossing troubleshooting guide here, but almost everything is the same. Please read it: [https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Troubleshooting](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Troubleshooting)
