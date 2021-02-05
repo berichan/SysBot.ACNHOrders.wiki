@@ -113,3 +113,5 @@ You can order an item using $order <item name> or using the catalogue functional
 There are two types of order loops:
 1) The "long" loop. This one restarts the game before starting the order functions. The first order will require this as well as orders after a fault/no-arrival. 
 2) The "shorter" loop. After a successfull order, the bot will wait at Orville, then begin the order functions.
+
+Please see [this video](https://youtu.be/Y-_Tg8bwveY) for how the bot should behave, as well as the [order wiki page](https://github.com/berichan/SysBot.ACNHOrders/wiki/How-to-order).
