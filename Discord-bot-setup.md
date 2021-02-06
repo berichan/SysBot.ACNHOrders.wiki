@@ -88,6 +88,8 @@ To set an anchor, a sudo user on discord (or the bot owner) will need to do use 
 * **$setAnchor**: To set that as the anchor for that position.
 * **$loadAnchor**: To load that anchor (should only be used for debugging to see if you've set the anchor correctly.
 
+Ensure your gates are **CLOSED** before attempting to load or set anchors.
+
 0: HouseEntryAnchor
 
 Set this anchor immediately when your player exits the house on start up. The command to set the anchor is `$setanchor 0` and test with `$loadanchor 0`
