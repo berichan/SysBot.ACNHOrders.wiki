@@ -1,5 +1,7 @@
 SysBot.ACNHOrders includes a mode that restores the online sessions after a network crash (eg after someone leaves quietly or crashes during their arrival animation). It is best used with endless treasure islands, you may [freeze your island's items](https://www.youtube.com/watch?v=1_0FbbIZLqM) such that they replenish on fly-in for other users while using the orderbot, so that no input is required from you.
 
+[Watch this video](https://youtu.be/vDmGlJ2LlGY) to see this functionality in action.
+
 To do this, you must set up the OrderBot like usual, with all anchors in place. Your drop position anchor (anchor 1) should be where you want to be teleported after the session is restored: [https://github.com/berichan/SysBot.ACNHOrders/wiki/Discord-bot-setup](https://github.com/berichan/SysBot.ACNHOrders/wiki/Discord-bot-setup)
 
 Once you have setup the bot, follow the instructions below.
