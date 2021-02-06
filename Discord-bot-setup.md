@@ -113,7 +113,7 @@ Set this anchor in front of Orville, the dodo, at the airport. The command to se
 4: AirportExitAnchor
 
 Set this anchor at the airport facing the exit door. The command to set the anchor is `$setanchor 4` and test with `$loadanchor 4`
-![Example](https://i.imgur.com/4Q66wqW.png)
+![Example](https://i.imgur.com/g1yyyJI.png)
 
 ## Testing
 
