@@ -92,7 +92,7 @@ Ensure your gates are **CLOSED** before attempting to load or set anchors.
 
 0: HouseEntryAnchor
 
-Set this anchor immediately when your player exits the house on start up. The command to set the anchor is `$setanchor 0` and test with `$loadanchor 0`
+Set this anchor immediately when your player exits the house on start up. Any movement at all will cause this anchor to corrupt, so ensure you don't have joy-con drift or have moved even a little from your starting position. The command to set the anchor is `$setanchor 0` and test with `$loadanchor 0`
 ![Example](https://i.imgur.com/V9eGx1x.png)
 
 1: DropPositionAnchor
