@@ -4,7 +4,7 @@ Ordering items is the same as [SysBot.AnimalCrossing](https://github.com/kwsch/S
 
 All commands will stack all stackable items to the maximum value, this does not need to be manually set (but you can do if you want)
 
-`$order <item names>`: You will be queued for the items written in the command, all orders will automatically be spread over 40 slots. So if you order 4 different items then you will get 10 of each.
+`$order <item names>`: You will be queued for the items written in the command, all orders will automatically be spread over 40 slots. So if you order 4 different items then you will get 10 of each. Additionally, if you order an item with variations then all body variations will be included in the order.
 
 `$order [nhi file]`: Simply attach an nhi (New Horizons Inventory) file created by either ACNHMobileSpawner or NHSE to your message with this command and you will be queued for these items. 
 
