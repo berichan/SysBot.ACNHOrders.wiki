@@ -67,7 +67,7 @@ The WrapAllItems and WrappingPaper values will be ignored in the OrderConfig par
 
 Main (again):
 * **AllowLookup**: Set this to true if you just want to allow users to call the `$lookup` and customize commands.
-* **LimitedDodoRestoreOnlyMode** See [Dodo restoration](https://github.com/berichan/SysBot.ACNHOrders/wiki/Automatic-dodo-online-session-restoring), this will turn off the order functionality of the application.
+* **LimitedDodoRestoreOnlyMode**: See [Dodo restoration](https://github.com/berichan/SysBot.ACNHOrders/wiki/Automatic-dodo-online-session-restoring), this will turn off the order functionality of the application.
 * **ForceUpdateAnchors**: Set this to true if you just want to update the anchors (covered below) without running the actual bot.
 * **MapPlaceX/Y** This is where your items will be injected for the order, try to make them as close to the airport as possible.
   * Use either ACNHMobileSpawner or NHSE to find good co-ordinates. Here's an example co-ordinate using the map editor in ACNHMobileSpawner: 
