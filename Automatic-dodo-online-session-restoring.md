@@ -11,7 +11,7 @@ Once you have setup the bot, follow the instructions below.
 Prior to starting, ensure you have frozen your island's items using ACNHMobileSpawner and my modified sys-botbase if you are using this functionality.
 
 1) Start your game, wait either somewhere on your map (not in the airport or in a building!).
-2) In your config.json, change the "LimitedDodoRestoreOnlyMode" value to true, then restart the exe if it was running.
+2) In your config.json, change the "LimitedDodoRestoreOnlyMode" value to true, and (optionally) "RestoreModeRefreshMap" to true if you want your map regenerated. Then restart the exe if it was running.
 3) The bot will automatically create an online session for you bu talking to Orville and fetching a dodo code.
 
 From this point on, if the online session ends then then bot will try to get a new one (endlessly, until it succeeds)
