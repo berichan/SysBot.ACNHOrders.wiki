@@ -37,3 +37,4 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **SetStatusAsDodoCode**: Set this to true to have the bot's status update whenever there's a dodo code update/restore
   * Everyone who can see the bot will be able to see the dodo code, so use this functionality wisely.
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
+  * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually.
