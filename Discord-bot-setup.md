@@ -36,7 +36,7 @@ Configure the bot's settings on your server. If you only want it in a few specif
 **NOTE:** You will need to restart the `.exe` for changes to take affect, after restarting you will also need to set the dodo code again.
 
 ## Configuration Setup ##
-Install either my [sys-botbase](https://github.com/berichan/sys-botbase/releases) or the original [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and [ldn-mitm](https://github.com/spacemeowx2/ldn_mitm/releases) to your switch running atmosphere if you haven't done already. Both of these are required to run this program.
+Install [sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and [ldn-mitm](https://github.com/spacemeowx2/ldn_mitm/releases) to your switch running atmosphere if you haven't done already. Both of these are required to run this program.
 
 Download and unzip [ACNH.SysBotOrders](https://berichan.github.io/GetNHSE/?SysBotOrders) to your computer.
 
