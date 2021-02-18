@@ -38,3 +38,8 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Everyone who can see the bot will be able to see the dodo code, so use this functionality wisely.
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
   * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually.
+
+## Restore mode-only commands
+* **$visitorList**: Prints the current list of visitors currently on the island.
+* **$sendDodo**: DMs the user the current dodo code.
+* **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement)
