@@ -62,6 +62,8 @@ OrderConfig:
   * Or do be mean, I'm a wiki, not a cop.
 * **RetryFetchDodoOnFail**: Whether or not to retry fetching the dodo code if the first try fails.
   * Set this to true if your connection isn't perfect.
+* **ShowIDs**: Whether or not you would like to include IDs in the echos and order replies.
+* **EchoArrivingLeavingChannels**: Channel IDs separated by a comma where you'd like to echo arrival and leaving events of orderers.
 
 The WrapAllItems and WrappingPaper values will be ignored in the OrderConfig part of the config, leave them as-is.
 
