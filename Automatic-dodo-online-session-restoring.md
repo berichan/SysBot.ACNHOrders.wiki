@@ -26,6 +26,10 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Orders will not work in this mode, the bot will try to fetch a new dodo code if the online session crashes.
 * **DodoRestoreFilename**: The filename where the new dodo code will be written to.
   * Hook this to your OBS window or whatever else you want to keep the dodo code updates for your viewers/visitors.
+* **VisitorFilename**: The filename where the visitor count will be written to.
+  * As above, hook in when needed.
+* **MinimizeDetails**: Whether or not we should minimize the amount of text written to the dodo/visitor files.
+  * This will also remove the town name for the dodo code file.
 * **EchoDodoChannels**: Channel IDs where the new dodo code will be posted. Can be left blank.
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **EchoArrivalChannels**:  Channel IDs where new arrivals will be posted. Can be left blank.
