@@ -43,3 +43,4 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **$visitorList**: Prints the current list of visitors currently on the island.
 * **$sendDodo**: DMs the user the current dodo code.
 * **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement)
+* **$newDodo**: Restarts the game and gets a new dodo code
