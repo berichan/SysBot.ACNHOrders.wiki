@@ -23,6 +23,7 @@ Create a new Discord Application and Bot for your server on Discord's [Developer
 To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions. Click on the OAuth2 tab in the sidebar, select bot under "Scopes," and grant your bot permissions. You will need at minimum:  
 * Send Messages
 * Read Message History
+* Manage Messages
 * Embed Links (for the neat embeds such as in `$info`.)
 
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
