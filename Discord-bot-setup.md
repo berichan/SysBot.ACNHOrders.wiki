@@ -77,6 +77,10 @@ Main (again):
 ![](https://i.imgur.com/N2oJxj5.png)
 * **MapPullChunkSize** How much of the map to pull over the network at a time. Set this to a lower amount if you are experiencing atmosphere crashes
   * The maximum value for this is 8192, which will give you the fastest map injection functionality.
+* **DeleteNonCommands**: If Channels is populated, should anything invalid (such as general conversation) be removed? Does not apply to sudo
+* **DialogueButtonPressExtraDelay**: Extra time to wait between dodo talk keypresses in milliseconds
+* **RestartGameWait**: Extra time in milliseconds to wait before game gets restarted.
+  * Possibly useful if you have to wait for the "checking if game can be played" wheel
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
