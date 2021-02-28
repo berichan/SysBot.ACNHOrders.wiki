@@ -81,6 +81,8 @@ Main (again):
 * **DialogueButtonPressExtraDelay**: Extra time to wait between dodo talk keypresses in milliseconds
 * **RestartGameWait**: Extra time in milliseconds to wait before game gets restarted.
   * Possibly useful if you have to wait for the "checking if game can be played" wheel
+* **LegacyDodoCodeRetrieval**: Set this to true if the instant text loop keeps trying to open the gates via local play
+  * All button presses will be much slower.
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
