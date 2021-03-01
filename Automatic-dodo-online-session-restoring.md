@@ -36,6 +36,7 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **RefreshMap**: Turning this on will refresh the map manually on fly-in of new visitors. 
   * **There's no need to turn this on if you've already frozen your map using ACNHMS**
+* **AllowDrop**: When set to true, and while accepting commands, allow the use of the item dropper.
 * **PostDodoCodeWithNewArrivals**: Whether to append the dodo code to arrival messages. Set to true if you'd like this.
   * Only really useful if chat is going fast and the dodo gets lost in the sea of people.
 * **SetStatusAsDodoCode**: Set this to true to have the bot's status update whenever there's a dodo code update/restore
