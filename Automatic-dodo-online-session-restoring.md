@@ -16,7 +16,7 @@ Prior to starting, ensure you have frozen your island's items/villagers/turnip p
 
 From this point on, if the online session ends then then bot will try to get a new one (endlessly, until it succeeds)
 
-The dodo code will be saved to a file called "Dodo.txt" in the executable folder.
+The dodo code will be saved to a file called "Dodo.txt" and the villager list in "Villagers.txt" in the executable folder, unless you decide to change the path.
 
 ## Dodo restore mode configuration
 
