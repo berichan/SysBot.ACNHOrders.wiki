@@ -12,7 +12,7 @@ Prior to starting, ensure you have frozen your island's items/villagers/turnip p
 
 1) Start your game, wait either somewhere on your map (not in the airport or in a building!).
 2) In your config.json, change the "LimitedDodoRestoreOnlyMode" value to true. See below for customization
-3) The bot will automatically create an online session for you bu talking to Orville and fetching a dodo code.
+3) The bot will automatically create an online session for you by talking to Orville and fetching a dodo code.
 
 From this point on, if the online session ends then then bot will try to get a new one (endlessly, until it succeeds)
 
@@ -36,7 +36,8 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **RefreshMap**: Turning this on will refresh the map manually on fly-in of new visitors. 
   * **There's no need to turn this on if you've already frozen your map using ACNHMS**
-* **AllowDrop**: When set to true, and while accepting commands, allow the use of the item dropper.
+* **AllowDrop**: When set to true, and while accepting commands, allow the use of the item dropper. 
+  * This is **NOT** the same item dropper as SysBot.AnimalCrossing. Bugs, fish, flowers, almost anything can be dropped.
 * **PostDodoCodeWithNewArrivals**: Whether to append the dodo code to arrival messages. Set to true if you'd like this.
   * Only really useful if chat is going fast and the dodo gets lost in the sea of people.
 * **SetStatusAsDodoCode**: Set this to true to have the bot's status update whenever there's a dodo code update/restore
