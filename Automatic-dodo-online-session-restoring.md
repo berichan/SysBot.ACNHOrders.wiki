@@ -50,3 +50,6 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **$sendDodo**: DMs the user the current dodo code.
 * **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement)
 * **$newDodo**: Restarts the game and gets a new dodo code
+
+* **$drop** Similar to the [SysBot.AnimalCrossing $drop command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#drop-module), but allows the drop of any item (wrapping not required)
+* **$injectVillager**: Similar to the [SysBot.AnimalCrossing $injectVillager command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#villager-module) but allows you to optionally select the injection slot. For example, `$injectVillager 3 cat23`.
