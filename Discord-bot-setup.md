@@ -81,6 +81,7 @@ Main (again):
 * **DialogueButtonPressExtraDelay**: Extra time to wait between dodo talk keypresses in milliseconds
 * **RestartGameWait**: Extra time in milliseconds to wait before game gets restarted.
   * Possibly useful if you have to wait for the "checking if game can be played" wheel
+* **ExtraTimeConnectionWait**: How much extra time, if any, should we wait while orville is connecting to the internet (in milliseconds)
 * **LegacyDodoCodeRetrieval**: Set this to true if the instant text loop keeps trying to open the gates via local play
   * All button presses will be much slower.
 * **AllowVillagerInjection**: Set this to true if you want to allow villager injections or order attachments.
