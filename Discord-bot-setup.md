@@ -83,6 +83,7 @@ Main (again):
   * Possibly useful if you have to wait for the "checking if game can be played" wheel
 * **LegacyDodoCodeRetrieval**: Set this to true if the instant text loop keeps trying to open the gates via local play
   * All button presses will be much slower.
+* **AllowVillagerInjection**: Set this to true if you want to allow villager injections or order attachments.
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
@@ -124,6 +125,14 @@ Set this anchor in front of Orville, the dodo, at the airport. The command to se
 
 Set this anchor at the airport facing the exit door. The command to set the anchor is `$setanchor 4` and test with `$loadanchor 4`
 ![Example](https://i.imgur.com/g1yyyJI.png)
+
+## Villagers
+
+Your users may request villagers by attaching villager:{id} to the end of their order command, this functionality is only available if you have `AllowVillagerInjection` set to true in your config.
+Please note that villagers will be injected to the first slot (0) of your save, so try to keep this house as close to the order drop zone as possible.
+
+For example, to order nook miles tickets and have raymond waiting for you on the island to take him, your order command would be 
+`$order nook miles ticket villager:cat23`
 
 ## Testing
 
