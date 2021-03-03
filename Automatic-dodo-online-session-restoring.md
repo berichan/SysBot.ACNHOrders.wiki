@@ -43,12 +43,12 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **SetStatusAsDodoCode**: Set this to true to have the bot's status update whenever there's a dodo code update/restore
   * Everyone who can see the bot will be able to see the dodo code, so use this functionality wisely.
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
-  * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually.
+  * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually. Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 
 ## Restore mode-only commands
 * **$visitorList**: Prints the current list of visitors currently on the island.
 * **$sendDodo**: DMs the user the current dodo code.
-* **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement)
+* **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement) Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 * **$newDodo**: Restarts the game and gets a new dodo code
 * **$drop** Similar to the [SysBot.AnimalCrossing $drop command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#drop-module), but allows the drop of any item (wrapping not required)
 * **$injectVillager**: Similar to the [SysBot.AnimalCrossing $injectVillager command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#villager-module) but allows you to optionally select the injection slot. For example, `$injectVillager 3 cat23`.
