@@ -1,5 +1,7 @@
 Please note that the setup to this bot is much different to other sysbots, and migrating will require you to move both the config.json and anchors.bin file.
 
+You must setup the bot normally even if you are only using the [automated/dodo-restore functionality](https://github.com/berichan/SysBot.ACNHOrders/wiki/Automatic-dodo-online-session-restoring) of the bot.
+
 How this bot works per order:
 1) Restart the game if this is the first order or the last order faulted. This is the most reliable way to do this if running endlessly atm, and the bot is designed to work full automated without any input from the host.
 2) Wait for Isabelle's speech (if any), Notify player to be ready, teleport player into their airport then in front of orville (or start here if the last order was a success), open gate & inform dodo code.
