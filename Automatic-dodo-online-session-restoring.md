@@ -45,10 +45,11 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
   * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually. Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 
-## Restore mode-only commands
+## Restore mode commands
 * **$visitorList**: Prints the current list of visitors currently on the island.
 * **$sendDodo**: DMs the user the current dodo code.
 * **$toggleMashB**: (sudo only) toggles whether or not the bot should mash the B button (useful if you get stuck on Isabelle's morning announcement) Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 * **$newDodo**: Restarts the game and gets a new dodo code
-* **$drop** Similar to the [SysBot.AnimalCrossing $drop command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#drop-module), but allows the drop of any item (wrapping not required)
+* **$drop**: Similar to the [SysBot.AnimalCrossing $drop command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#drop-module), but allows the drop of any item (wrapping not required)
 * **$injectVillager**: Similar to the [SysBot.AnimalCrossing $injectVillager command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#villager-module) but allows you to optionally select the injection slot. For example, `$injectVillager 3 cat23`.
+* **$speak**: During idle time, this will open up the keyboard and say a message, only guaranteed to work while someone is on your island. Supports all languages.
