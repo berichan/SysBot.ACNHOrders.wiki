@@ -8,6 +8,12 @@ All commands will stack all stackable items to the maximum value, this does not 
 
 `$order [nhi file]`: Simply attach an nhi (New Horizons Inventory) file created by either ACNHMobileSpawner or NHSE to your message with this command and you will be queued for these items. 
 
+## Additional commands
+
+`$speak`: This will open up the keyboard and say a message, only guaranteed to work while someone is on your island. Supports all languages.
+
+`$checkState`: Will print the state of the next order. Good = the order will start without restarting the game, whereas Bad is the opposite.
+
 ## Support Discord
 
 I have 2 channels in my discord where you can copy/paste/adapt order instructions, as well as a channel for ordering using ACNHMobileSpawner. Feel free to use them as a template for your own channels.
