@@ -27,6 +27,10 @@ Orders work the same as the discord bot, but due to Twitch whisper limits, the b
 
 All pings will happen in the chat. 
 
+### Blocking dodo codes
+
+A file named "blocker.txt" will be written with a symbol, then cleared while the dodo is being show on screen. Simply add this as a text resource and place/scale it over where the dialogue box show up on your OBS scene. The default symbol is a heart, but you may change this with any utf8 value if required.
+
 # Dodo restore mode
 
 All dodo restore mode functionality is information set by host-defined commands. You may add, edit or delete as required in the twitch.json under the `**UserDefinitedCommands**` parameter. I recommend adding personal/rule commands for your island as a message too, if applicable.
