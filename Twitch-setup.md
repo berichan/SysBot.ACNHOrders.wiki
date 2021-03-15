@@ -23,7 +23,7 @@ Whisper = 2,
 
 # Order Mode
 
-Orders work the same as the discord bot, but due to Twitch whisper limits, the bot requires that users whisper a 3-digit pin once their order is in a temporary queue, then use this pin on an external open-source page [(https://berichan.github.io/GetDodoCode/)](https://berichan.github.io/GetDodoCode/) to reveal the dodo code once it has been generated.
+Orders work the same as the discord bot, but due to Twitch whisper limits, the bot requires that users whisper a 3-digit pin once their order is in a temporary queue, then use this pin on an external open-source page [(https://berichan.github.io/GetDodoCode/)](https://berichan.github.io/GetDodoCode/) to reveal the dodo code once it has been generated. The page the user will see will be slightly different, as the hash does not need to be entered manually, all they have to do is enter their pin.
 
 All pings will happen in the chat. 
 
