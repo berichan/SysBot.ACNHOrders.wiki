@@ -1,5 +1,3 @@
-**This is a placeholder page, Twitch functionality is not yet usable due to a broken bot implementation.**
-
 A seperate config is required to setup the twitch functionality. The bot will automatically create a twitch.json file upon first startup.
 **The [discord bot must be set up](https://github.com/berichan/SysBot.ACNHOrders/wiki/Discord-bot-setup) to use the Twitch functionality of the bot. This cannot be changed, the bot uses discord as a front-end**
 
