@@ -3,11 +3,9 @@ A seperate config is required to setup the twitch functionality. The bot will au
 
 Get a bot token from Twitch, fill out the twitch configuration fields, then start. You will need to define:
 
-Channel: The username that owns the channel you will be streaming on; this is to tell your bot which channel to join and interact with.
-
-Username: The username of the bot account that will be interacting with your channel.
-
-Token: The [login token](https://dev.twitch.tv/docs/irc) for the bot account.
+1. Channel: The username that owns the channel you will be streaming on; this is to tell your bot which channel to join and interact with.
+2. Username: The username of the bot account that will be interacting with your channel.
+3. Token: The [login token](https://dev.twitch.tv/docs/irc) for the bot account.
 
 WARNING: Do not run the bot with credentials that are your own user (streaming) account.
 
