@@ -38,7 +38,7 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **RefreshMap**: Turning this on will refresh the map manually on fly-in of new visitors. 
   * **There's no need to turn this on if you've already frozen your map using ACNHMS**
-* **RefreshTerrainData**: When set to true, restore mode will also refresh the terrain + elevation + villager houses. 
+* **RefreshTerrainData**: When set to true, restore mode will also refresh the terrain + elevation.
   * **Requires refresh map to be set to true.**
 * **AllowDrop**: When set to true, and while accepting commands, allow the use of the item dropper. 
   * This is **NOT** the same item dropper as SysBot.AnimalCrossing. Bugs, fish, flowers, almost anything can be dropped.
