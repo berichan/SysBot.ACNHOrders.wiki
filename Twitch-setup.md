@@ -32,7 +32,7 @@ A file named "blocker.txt" will be written with a symbol, then cleared while the
 
 # Dodo restore mode
 
-All dodo restore mode functionality is information set by host-defined commands. You may add, edit or delete as required in the twitch.json under the `**UserDefinitedCommands**` parameter. I recommend adding personal/rule commands for your island as a message too, if applicable.
+All dodo restore mode functionality is information set by host-defined commands. You may add, edit or delete as required in the twitch.json under the `UserDefinitedCommands` and/or `UserDefinedSubOnlyCommands` parameter, as well as their respective return message destinations. I recommend adding personal/rule commands for your island as a message too, if applicable.
 
 The following values can be placed in messages:
 * {islandname}: The island name of the currently running bot
