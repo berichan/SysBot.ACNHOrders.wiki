@@ -100,7 +100,7 @@ There are 5 of these anchors you need to set and it should take about 5 minutes 
 To set an anchor, a sudo user on discord (or the bot owner) will need to do use following commands:
 
 * **$setAnchor**: To set that as the anchor for that position.
-* **$loadAnchor**: To load that anchor (should only be used for debugging to see if you've set the anchor correctly.
+* **$loadAnchor**: To load that anchor (should only be used for debugging to see if you've set the anchor correctly.)
 
 Ensure your gates are **CLOSED** before attempting to load or set anchors.
 
