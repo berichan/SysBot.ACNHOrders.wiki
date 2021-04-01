@@ -86,6 +86,9 @@ Main (again):
 * **ExtraTimeConnectionWait**: How much extra time, if any, should we wait while orville is connecting to the internet (in milliseconds)
 * **LegacyDodoCodeRetrieval**: Set this to true if the instant text loop keeps trying to open the gates via local play
   * All button presses will be much slower.
+* **ExperimentalFreezeDodoCodeRetrieval**: Should we freeze instant text and send the entire dodo fetch as one command? (requires sys-botbase >= 1.72)
+  * Will not work alongside third party refresh functions (will work fine with freeze on the built-in refresh)
+* **ExperimentalSleepScreenOnIdle**: Should we sleep the screen when not doing anything? (requires sys-botbase >= 1.72)
 * **AllowVillagerInjection**: Set this to true if you want to allow villager injections or order attachments.
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
