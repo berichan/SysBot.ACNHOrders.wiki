@@ -90,6 +90,12 @@ Main (again):
   * Will not work alongside third party refresh functions (will work fine with freeze on the built-in refresh)
 * **ExperimentalSleepScreenOnIdle**: Should we sleep the screen when not doing anything? (requires sys-botbase >= 1.72)
 * **AllowVillagerInjection**: Set this to true if you want to allow villager injections or order attachments.
+* **HideArrivalNames**: Should we blank out island and arrival names on the arrivals screen?
+* **BlockerEmoji**: Character to use to be placed over the dodo and arrival names. 
+  * Written to blocker.txt and to be used as a text source in streaming software.
+* **FieldLayerNHLDirectory**: NHL directory to be used by $loadLayer
+  * Place .nhl files created by ACNHMS or NHSE in this directory and load them when refreshing using the built-in refresher.
+* **AllowKnownAbusers**: Should we allow known hackers/abusers from using the order bot? (community-built list)
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
