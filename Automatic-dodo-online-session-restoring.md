@@ -56,6 +56,7 @@ These config values can be found in the config.json under "DodoRestoreConfig":
 * **$newDodo**: Restarts the game and gets a new dodo code
 * **$drop**: Similar to the [SysBot.AnimalCrossing $drop command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#drop-module), but allows the drop of any item (wrapping not required)
 * **$injectVillager**: Similar to the [SysBot.AnimalCrossing $injectVillager command](https://github.com/kwsch/SysBot.AnimalCrossing/wiki/Discord-Commands#villager-module) but allows you to optionally select the injection slot. For example, `$injectVillager 3 cat23`.
+* **$mvi**: As above, but allows injecting multiple villagers in one command.
 * **$speak**: During idle time, this will open up the keyboard and say a message, only guaranteed to work while someone is on your island. Supports all languages.
 * **$dodo**: Will print the dodo code in the current channel.
   * I've implemented dodo-code image rendering if you want fancier dodo notifications, create a base for your dodo image (ideally 8x5), convert/name it dodo.png, then find a ttf font, name it dodo.ttf and put them both in the exe folder. Every time you call $dodo it'll upload the rendered dodo image, an example for my treasure island is below.
