@@ -46,6 +46,9 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Only really useful if chat is going fast and the dodo gets lost in the sea of people.
 * **SetStatusAsDodoCode**: Set this to true to have the bot's status update whenever there's a dodo code update/restore
   * Everyone who can see the bot will be able to see the dodo code, so use this functionality wisely.
+* **ReinjectMovedOutVillagers**: When set to true, the bot will reinject lost villagers while running from the bot's own villager database.
+* **DodoFontPercentageSize**: Change the percentage of the dodo code font size if using the fancy dodo code renderer.
+  * Scroll to the bottom of this page to view usage.
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
   * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually. Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 
