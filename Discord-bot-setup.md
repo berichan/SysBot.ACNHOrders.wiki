@@ -49,8 +49,20 @@ Run the SysBot.ACNHOrders.exe file in the SysBot-ACNH-Orders folder
 This will create an empty config.json which you will need to fill out. Most of the fields are self-explanatory, and are explained in the SysBot.AnimalCrossing repo at the top of this page. I'll summarize the few you need to change here:
 
 Main:
+* **Name**: The name of your bot, seperate from the username and nickname your bot has in Discord.
+  * This will also display in the playing status of your bot. It will say `Playing` followed by whatever you changed this variable to.
 * **Token**: The token of your Discord application, to request a token go to Discord's [Developer Portal](https://discord.com/developers/applications). 
   * Do not share this token with other people, as it will allow them to run their own code on your bot account.
+* **Prefix**: Character before your message that indicates it's a command. 
+  * Default is `$`.
+* **RoleUseBot**: Name of the role required to use bot commands other than `$help` and `$info`.  
+  * Leaving this as the default `@everyone` will make it so no role is required.
+* **Channels**: List of channel IDs in which commands may be used. 
+  * Leaving this empty causes commands to be usable in any channel.
+* **Users**: List of user IDs that are allowed to use commands. 
+  * Leaving this empty causes anyone to be able to use commands. Alternatively, just setup using RoleUseBot above.
+* **Sudo**: List of user IDs that are granted sudo access, allowing them to use commands in the Control Module. 
+* **LoggingChannels**: List of discord channel IDs where you want verbose bot logging.
 
 OrderConfig:
 * **MaxQueueCount**: The maximum number of people the bot will queue before it stops accepting new users.
