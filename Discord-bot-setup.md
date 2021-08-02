@@ -112,6 +112,9 @@ Main (again):
 * **FieldLayerNHLDirectory**: NHL directory to be used by $loadLayer
   * Place .nhl files created by ACNHMS or NHSE in this directory and load them when refreshing using the built-in refresher.
 * **AllowKnownAbusers**: Should we allow known hackers/abusers from using the order bot? (community-built list)
+* **AvoidSystemUpdate**: Should we press up once before starting the game? Not guaranteed to avoid the update, but the bot will try its best.
+* **SignalrConfig**: If you have a web server that accepts SignalR requests, the bot can send dodo code updates to your server.
+  * It's up to you to create the server. Relevant classes for your client are in the source's Signalr folder
 * **IP**: The IP that should be connected to.
   * You can find this by going to the Homebrew Menu on your Switch and pressing Y.
 * **Port**: Port the bot will try to connect to, do not change this.  
