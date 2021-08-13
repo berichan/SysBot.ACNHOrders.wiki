@@ -51,6 +51,8 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Scroll to the bottom of this page to view usage.
 * **MashB**: Set this to true if you'd like to encertain that the bot processes any dialogue or events (such as morning announcements).
   * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually. Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
+* **AutoNewDodoTimeMinutes**: When set to anything above -1, the bot will automatically fetch a new dodo every x minutes if the island is empty.
+  * If you have one person on your island at a time, set this to your island time limit and you'll get a new dodo code every time your visitor leaves.
 
 ## Restore mode commands
 * **$visitorList**: Prints the current list of visitors currently on the island.
