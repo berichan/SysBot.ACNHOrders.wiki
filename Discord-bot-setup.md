@@ -28,6 +28,10 @@ To invite the Bot to your server, you must generate an OAuth2 URL with the corre
 * Manage Messages
 * Embed Links (for the neat embeds such as in `$info`.)
 
+Optionally
+* Add Reactions
+* Use External Emojis
+
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
 - Enable ``Privileged Gateway Intents`` and ``Server Members Intent`` under the same tab.
 
