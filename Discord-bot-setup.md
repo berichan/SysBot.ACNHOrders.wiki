@@ -1,3 +1,12 @@
+## Prerequisits
+
+You must have the following to run a copy of this bot:
+
+* A custom-firmware capable switch running [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) that isn't banned. 
+* A legitimate copy of ACNH (either digital or cart)
+
+## Details
+
 Please note that the setup to this bot is much different to other sysbots, and migrating will require you to move both the config.json and anchors.bin file.
 
 You must setup the bot normally even if you are only using the [automated/dodo-restore functionality](https://github.com/berichan/SysBot.ACNHOrders/wiki/Automatic-dodo-online-session-restoring) of the bot.
