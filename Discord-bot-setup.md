@@ -92,7 +92,7 @@ OrderConfig:
   * Set this to true if your connection isn't perfect.
 * **ShowIDs**: Whether or not you would like to include IDs in the echos and order replies.
 * **PingOnAbuseDetection**: Should the bot ping the bot owner when it detects an alt account?
-* **PenaltyBanCount**: Set this to a number higher than 0 if you want to softban people for not arriving/leaving on time
+* **PenaltyBanCount**: Set this to a number higher than 0 if you want to softban people for not arriving/leaving on time. This must be above 0 to use the ban command
 * **PositionCommandCooldown**: How many seconds a user has to wait to use the $qs/$position commands
 * **NHIPresetsDirectory**: Folder of presets that can be ordered using $preset [filename]
 * **EchoArrivingLeavingChannels**: Channel IDs separated by a comma where you'd like to echo arrival and leaving events of orderers.
