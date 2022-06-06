@@ -36,8 +36,12 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **EchoArrivalChannels**:  Channel IDs where new arrivals will be posted. Can be left blank.
   * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
+* **EchoIslandUpdateChannels**:  Channel IDs where island updates (such as NHL cycles) will be posted. Can be left blank.
+  * Use [Discord developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-) to view channel IDs.
 * **RefreshMap**: Turning this on will refresh the map manually on fly-in of new visitors. 
   * **There's no need to turn this on if you've already frozen your map using ACNHMS**
+* **FreezeMap**: Turning this on will freeze the layer 1 (item layer) of your map perpetually. 
+  * **Freeze will remain even after the application quits, use the `unfreezeAll` discord command to remove it. This will NOT work alongside RefreshMap for obvious reasons, nor will it work with the drop functionality.**
 * **RefreshTerrainData**: When set to true, restore mode will also refresh the terrain + elevation.
   * **Requires refresh map to be set to true.**
 * **AllowDrop**: When set to true, and while accepting commands, allow the use of the item dropper. 
@@ -53,6 +57,8 @@ These config values can be found in the config.json under "DodoRestoreConfig":
   * You may manually toggle this on/off using $toggleMashB if you need to take control of your bot manually. Mash B automatically turns off during normal functionality (eg while dropping items or talking to orville to fetch a dodo code)
 * **AutoNewDodoTimeMinutes**: When set to anything above -1, the bot will automatically fetch a new dodo every x minutes if the island has no visitors.
   * If you have one person on your island at a time, set this to your island time limit and you'll get a new dodo code every time your visitor leaves.
+* **CycleNHLs**: When set to true this will cycle through item layers using the below interval.
+* **CycleNHLMinutes**: The amount of time in minutes to wait between cycles. Set this to -1 to cycle through NHLs daily at midnight local time.
 
 ## Restore mode commands
 * **$visitorList**: Prints the current list of visitors currently on the island.
