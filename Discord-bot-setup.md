@@ -42,7 +42,7 @@ Optionally
 * Use External Emojis
 
 Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
-- Enable ``Privileged Gateway Intents`` and ``Server Members Intent`` under the same tab.
+- Enable ``Privileged Gateway Intents``, ``Server Members Intent`` and ``Message Content Intent`` under the same tab.
 
 ## Before Starting
 When you start the application by clicking the `.exe`, the Discord bot will be launched.  
