@@ -2,7 +2,7 @@
 
 You must have the following to run a copy of this bot:
 
-* A custom-firmware capable switch running [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) that isn't banned. 
+* A custom-firmware capable switch running [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) in sysnand that isn't banned. DO NOT USE EMUNAND!
 * A legitimate copy of ACNH (either digital or cart)
 
 ## Details
