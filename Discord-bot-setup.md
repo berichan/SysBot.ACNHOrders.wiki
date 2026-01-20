@@ -31,7 +31,7 @@ I would also like to credit to [Glaze](https://github.com/Glazelf) for the amazi
 ## Setup 
 Create a new Discord Application using the [SysBot.NET guide here](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration#creating-a-discord-bot) to correctly invite the bot to your Discord server.
 
-Optionally at these permissions during this, but they are not required.
+Optionally add these permissions during setup.
 * Add Reactions
 * Use External Emojis
 
