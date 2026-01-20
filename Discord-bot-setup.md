@@ -29,20 +29,13 @@ Parts of this guide are liberally adapted from [SysBot.AnimalCrossing](https://g
 I would also like to credit to [Glaze](https://github.com/Glazelf) for the amazing documentation upkeep he does.
 
 ## Setup 
-Create a new Discord Application and Bot for your server on Discord's [Developer Portal](https://discord.com/developers/applications).
+Create a new Discord Application using the [SysBot.NET guide here](https://github.com/kwsch/SysBot.NET/wiki/Discord-Integration#creating-a-discord-bot) to correctly invite the bot to your Discord server.
 
-To invite the Bot to your server, you must generate an OAuth2 URL with the correct permissions. Click on the OAuth2 tab in the sidebar, select bot under "Scopes," and grant your bot permissions. You will need at minimum:  
-* Send Messages
-* Read Message History
-* Manage Messages
-* Embed Links (for the neat embeds such as in `$info`.)
-
-Optionally
+Optionally at these permissions during this, but they are not required.
 * Add Reactions
 * Use External Emojis
 
-Under the Bot tab, make your bot private to prevent other people from inviting it to their servers and using your Switch.
-- Enable ``Privileged Gateway Intents``, ``Server Members Intent`` and ``Message Content Intent`` under the same tab.
+Make sure you make your bot private to prevent other people from inviting it to their servers and using your Switch!
 
 ## Before Starting
 When you start the application by clicking the `.exe`, the Discord bot will be launched.  
