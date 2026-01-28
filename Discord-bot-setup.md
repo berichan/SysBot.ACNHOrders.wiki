@@ -89,6 +89,7 @@ OrderConfig:
 * **PositionCommandCooldown**: How many seconds a user has to wait to use the $qs/$position commands
 * **NHIPresetsDirectory**: Folder of presets that can be ordered using $preset [filename]
 * **EchoArrivingLeavingChannels**: Channel IDs separated by a comma where you'd like to echo arrival and leaving events of orderers.
+* **ArrivalExtraWaitTime**: How much extra time to wait for arrivals in ms. Increase this time if your internet is slow and people are taking longer to join your island.
 
 The WrapAllItems and WrappingPaper values will be ignored in the OrderConfig part of the config, leave them as-is.
 
